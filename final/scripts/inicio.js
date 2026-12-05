@@ -1,6 +1,6 @@
 import { iniciarMenu } from "./menu.mjs";
 import { buscarAtividades } from "./dados.mjs";
-import { criarCartao } from "./cartoes.mjs";
+import { criarCartao, formatarPreco } from "./cartoes.mjs";
 import { mostrarTempo } from "./tempo.mjs";
 
 iniciarMenu();
@@ -24,7 +24,9 @@ if (atividades.length === 0) {
     <div>
       <h3>${sorteada.nome}</h3>
       <p>${sorteada.descricao}</p>
-      <p>${sorteada.onde}</p>
+      <p><strong>Onde:</strong> ${sorteada.onde}</p>
+      <p><strong>Preço:</strong> ${formatarPreco(sorteada.preco)} por pessoa</p>
+      <p><strong>Grupo:</strong> ${sorteada.pessoasMin} a ${sorteada.pessoasMax} pessoas · ${sorteada.duracao}</p>
     </div>
   `;
 }
