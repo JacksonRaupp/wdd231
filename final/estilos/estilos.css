@@ -222,6 +222,7 @@ section {
 }
 
 #temperatura {
+  min-height: 80px;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -232,7 +233,12 @@ section {
   line-height: 1;
 }
 
+#condicao {
+  min-height: 1.6em;
+}
+
 #previsao {
+  min-height: 15.5rem;
   padding: 0;
   list-style: none;
 }
@@ -254,6 +260,7 @@ section {
 }
 
 #dica-tempo {
+  min-height: 4.8em;
   color: var(--branco);
   font-weight: bold;
 }
@@ -502,6 +509,14 @@ footer section {
 @media (min-width: 1024px) {
   .grade {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  #previsao {
+    min-height: 10rem;
+  }
+
+  #dica-tempo {
+    min-height: 3.2em;
   }
 
   #atividade-destaque {
