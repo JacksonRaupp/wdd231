@@ -297,6 +297,19 @@ dialog::backdrop {
   margin-bottom: 20px;
 }
 
+/* Atribuições */
+
+.creditos {
+  padding: 0;
+  list-style: none;
+}
+
+.creditos li {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+}
+
 /* Formulário */
 
 form {
