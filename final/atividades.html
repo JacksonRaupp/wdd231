@@ -1,0 +1,104 @@
+<!doctype html>
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rolê em Grupo | Atividades</title>
+    <meta name="author" content="Jackson Raupp">
+    <meta
+      name="description"
+      content="Lista com 15 atividades para fazer com os amigos em Cuiabá e Várzea Grande, com preço, tamanho do grupo e filtro por ambiente.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Rolê em Grupo">
+    <meta property="og:title" content="Rolê em Grupo | Atividades">
+    <meta
+      property="og:description"
+      content="Kart, paintball, boliche, trilha e mais: veja preço, tamanho do grupo e onde fazer cada atividade."
+    >
+    <meta property="og:image" content="https://jacksonraupp.github.io/wdd231/final/imagens/og-role.jpg">
+    <meta property="og:url" content="https://jacksonraupp.github.io/wdd231/final/atividades.html">
+
+    <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@700&display=swap"
+      rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="estilos/estilos.css">
+
+    <script type="module" src="scripts/atividades.js"></script>
+  </head>
+
+
+  <body>
+    <header>
+      <a href="index.html" id="marca">
+        <img src="imagens/logo.svg" alt="" width="40" height="40">
+        Rolê em Grupo
+      </a>
+
+      <button id="botao-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+        ☰
+      </button>
+
+      <nav>
+        <ul id="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="atividades.html" class="ativo" aria-current="page">Atividades</a></li>
+          <li><a href="monte-seu-role.html">Monte seu rolê</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Atividades</h1>
+
+      <div id="filtros"></div>
+      <p id="total"></p>
+
+      <div id="lista-atividades" class="grade"></div>
+
+      <dialog id="detalhes" aria-labelledby="detalhes-titulo">
+        <div id="detalhes-conteudo"></div>
+        <button type="button" id="fechar" class="botao">Fechar</button>
+      </dialog>
+    </main>
+
+    <footer>
+      <section>
+        <h2>Contato</h2>
+        <p>Cuiabá e Várzea Grande - MT</p>
+        <p>contato@roleemgrupo.example</p>
+      </section>
+
+      <section>
+        <h2>Redes sociais</h2>
+        <div class="redes">
+          <a href="https://www.instagram.com/">
+            <img src="imagens/instagram.svg" alt="Instagram" width="28" height="28">
+          </a>
+          <a href="https://www.youtube.com/">
+            <img src="imagens/youtube.svg" alt="YouTube" width="28" height="28">
+          </a>
+          <a href="https://www.facebook.com/">
+            <img src="imagens/facebook.svg" alt="Facebook" width="28" height="28">
+          </a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Jackson Raupp</h2>
+        <p>&copy; 2026 Rolê em Grupo - Projeto Final WDD 231</p>
+        <p><a href="atribuicoes.html">Atribuições</a></p>
+        <p><a href="#">Vídeo do projeto</a></p>
+      </section>
+    </footer>
+  </body>
+</html>
