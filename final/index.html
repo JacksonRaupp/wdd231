@@ -1,0 +1,125 @@
+<!doctype html>
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rolê em Grupo | Atividades com os amigos em Cuiabá e Várzea Grande</title>
+    <meta name="author" content="Jackson Raupp">
+    <meta
+      name="description"
+      content="Ideias de rolê para fazer com os amigos em Cuiabá e Várzea Grande: kart, paintball, boliche, trilha, banho de rio e mais, com o tempo do dia.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Rolê em Grupo">
+    <meta property="og:title" content="Rolê em Grupo | Seu rolê começa aqui">
+    <meta
+      property="og:description"
+      content="Atividades para fazer com os amigos em Cuiabá e Várzea Grande, com preço, tamanho do grupo e previsão do tempo."
+    >
+    <meta property="og:image" content="https://jacksonraupp.github.io/wdd231/final/imagens/og-role.jpg">
+    <meta property="og:url" content="https://jacksonraupp.github.io/wdd231/final/">
+
+    <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@700&display=swap"
+      rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="estilos/estilos.css">
+
+    <script type="module" src="scripts/inicio.js"></script>
+  </head>
+
+
+  <body>
+    <header>
+      <a href="index.html" id="marca">
+        <img src="imagens/logo.svg" alt="" width="40" height="40">
+        Rolê em Grupo
+      </a>
+
+      <button id="botao-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+        ☰
+      </button>
+
+      <nav>
+        <ul id="menu">
+          <li><a href="index.html" class="ativo" aria-current="page">Início</a></li>
+          <li><a href="atividades.html">Atividades</a></li>
+          <li><a href="monte-seu-role.html">Monte seu rolê</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="inicio">
+      <section id="hero">
+        <img
+          src="imagens/hero.webp"
+          alt="Grupo de amigos caminhando juntos em uma trilha"
+          width="1200"
+          height="600"
+          fetchpriority="high"
+        >
+
+        <div id="chamada">
+          <h1>Seu rolê começa aqui</h1>
+          <p>Ideias para curtir com os amigos em Cuiabá e Várzea Grande.</p>
+          <a href="monte-seu-role.html" class="botao">Monte seu rolê</a>
+        </div>
+      </section>
+
+      <section id="tempo" class="cartao">
+        <h2>Tempo em Cuiabá</h2>
+        <p id="temperatura"></p>
+        <p id="condicao"></p>
+        <ul id="previsao"></ul>
+      </section>
+
+      <section id="destaque" class="cartao">
+        <h2>Atividade em destaque</h2>
+        <div id="atividade-destaque"></div>
+      </section>
+
+      <section id="atividades">
+        <h2>Atividades</h2>
+        <div id="lista-inicio" class="grade"></div>
+        <a href="atividades.html" class="botao">Ver todas as atividades</a>
+      </section>
+    </main>
+
+    <footer>
+      <section>
+        <h2>Contato</h2>
+        <p>Cuiabá e Várzea Grande - MT</p>
+        <p>contato@roleemgrupo.example</p>
+      </section>
+
+      <section>
+        <h2>Redes sociais</h2>
+        <div class="redes">
+          <a href="https://www.instagram.com/">
+            <img src="imagens/instagram.svg" alt="Instagram" width="28" height="28">
+          </a>
+          <a href="https://www.youtube.com/">
+            <img src="imagens/youtube.svg" alt="YouTube" width="28" height="28">
+          </a>
+          <a href="https://www.facebook.com/">
+            <img src="imagens/facebook.svg" alt="Facebook" width="28" height="28">
+          </a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Jackson Raupp</h2>
+        <p>&copy; 2026 Rolê em Grupo - Projeto Final WDD 231</p>
+        <p><a href="atribuicoes.html">Atribuições</a></p>
+      </section>
+    </footer>
+  </body>
+</html>

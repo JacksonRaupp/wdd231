@@ -1,0 +1,168 @@
+[
+  {
+    "nome": "Kart",
+    "imagem": "kart.webp",
+    "ambiente": "Ao ar livre",
+    "preco": 100,
+    "pessoasMin": 4,
+    "pessoasMax": 12,
+    "duracao": "1 hora",
+    "onde": "Kartódromos de Cuiabá e Várzea Grande",
+    "descricao": "Corrida de kart com volta cronometrada. Dá para fazer um campeonato entre os amigos e premiar o mais rápido."
+  },
+  {
+    "nome": "Paintball",
+    "imagem": "paintball.webp",
+    "ambiente": "Ao ar livre",
+    "preco": 80,
+    "pessoasMin": 6,
+    "pessoasMax": 20,
+    "duracao": "2 horas",
+    "onde": "Campos de paintball da Baixada Cuiabana",
+    "descricao": "Dois times, equipamento de proteção e muita estratégia. O pacote básico costuma incluir 100 bolinhas por pessoa."
+  },
+  {
+    "nome": "Escape room",
+    "imagem": "escape-room.webp",
+    "ambiente": "Local fechado",
+    "preco": 70,
+    "pessoasMin": 3,
+    "pessoasMax": 6,
+    "duracao": "1 hora",
+    "onde": "Salas temáticas em Cuiabá",
+    "descricao": "O grupo fica trancado em uma sala temática e precisa resolver enigmas para sair antes de o tempo acabar."
+  },
+  {
+    "nome": "Boliche",
+    "imagem": "boliche.webp",
+    "ambiente": "Local fechado",
+    "preco": 40,
+    "pessoasMin": 2,
+    "pessoasMax": 8,
+    "duracao": "1 hora",
+    "onde": "Shoppings de Cuiabá",
+    "descricao": "Pista com ar-condicionado e sapatos inclusos. Ótimo para dias de chuva e para grupos com idades diferentes."
+  },
+  {
+    "nome": "Trilha",
+    "imagem": "trilha.webp",
+    "ambiente": "Ao ar livre",
+    "preco": 0,
+    "pessoasMin": 2,
+    "pessoasMax": 15,
+    "duracao": "3 horas",
+    "onde": "Parque Mãe Bonifácia (Cuiabá) e Chapada dos Guimarães",
+    "descricao": "Caminhada no meio do cerrado, com mirantes e cachoeiras. Leve água, protetor solar e saia cedo para fugir do calor."
+  },
+   {
+    "nome": "Karaokê",
+    "imagem": "karaoke.webp",
+    "ambiente": "Local fechado",
+    "preco": 40,
+    "pessoasMin": 4,
+    "pessoasMax": 15,
+    "duracao": "3 horas",
+    "onde": "Bares com karaokê em Cuiabá",
+    "descricao": "Microfone na mão e repertório que vai do sertanejo ao rock. Quanto maior o grupo, mais divertido."
+  },
+  {
+    "nome": "Tênis de mesa",
+    "imagem": "tenis-de-mesa.webp",
+    "ambiente": "Local fechado",
+    "preco": 20,
+    "pessoasMin": 2,
+    "pessoasMax": 8,
+    "duracao": "2 horas",
+    "onde": "Clubes e áreas de lazer de condomínios",
+    "descricao": "Partidas rápidas de simples ou de duplas. Dá para montar um torneio em que quem perde sai e dá a vez."
+  },
+  {
+    "nome": "Banho de rio",
+    "imagem": "banho-de-rio.webp",
+    "ambiente": "Ao ar livre",
+    "preco": 30,
+    "pessoasMin": 2,
+    "pessoasMax": 20,
+    "duracao": "Dia inteiro",
+    "onde": "Balneários da Baixada Cuiabana e da Chapada dos Guimarães",
+    "descricao": "Água fresca, sombra e quiosques para passar o dia. Combine com um churrasco e aproveite até o fim da tarde."
+  },
+  {
+    "nome": "Churrasco",
+    "imagem": "churrasco.webp",
+    "ambiente": "Ao ar livre",
+    "preco": 50,
+    "pessoasMin": 5,
+    "pessoasMax": 30,
+    "duracao": "4 horas",
+    "onde": "Casa de um amigo, chácara ou área de lazer alugada",
+    "descricao": "O rolê clássico de Mato Grosso: cada um ajuda nas compras e o grupo divide a conta da carne, do carvão e das bebidas."
+  },
+  {
+    "nome": "Videogame",
+    "imagem": "videogame.webp",
+    "ambiente": "Local fechado",
+    "preco": 0,
+    "pessoasMin": 2,
+    "pessoasMax": 8,
+    "duracao": "3 horas",
+    "onde": "Casa de um amigo",
+    "descricao": "Torneio de jogos de futebol, luta ou corrida. Cada um leva um controle e um lanche para dividir."
+  },
+  {
+    "nome": "Jogos de tabuleiro",
+    "imagem": "jogos-de-tabuleiro.webp",
+    "ambiente": "Local fechado",
+    "preco": 0,
+    "pessoasMin": 3,
+    "pessoasMax": 8,
+    "duracao": "3 horas",
+    "onde": "Casa de um amigo ou cafés com jogos",
+    "descricao": "Jogos de estratégia, cartas e dedução. Bom para conversar e dar risada sem gastar quase nada."
+  },
+  {
+    "nome": "Futebol society",
+    "imagem": "futebol-society.webp",
+    "ambiente": "Ao ar livre",
+    "preco": 25,
+    "pessoasMin": 10,
+    "pessoasMax": 16,
+    "duracao": "1 hora",
+    "onde": "Quadras de society em Cuiabá e Várzea Grande",
+    "descricao": "O aluguel da quadra é dividido entre todos. Com 16 pessoas dá para montar dois times e ainda ter reservas."
+  },
+  {
+    "nome": "Vôlei de areia",
+    "imagem": "volei-de-areia.webp",
+    "ambiente": "Ao ar livre",
+    "preco": 15,
+    "pessoasMin": 4,
+    "pessoasMax": 12,
+    "duracao": "2 horas",
+    "onde": "Quadras de areia em parques e clubes",
+    "descricao": "Jogo em duplas ou em quartetos. Melhor no fim da tarde, quando o sol de Cuiabá dá uma trégua."
+  },
+   {
+    "nome": "Pesca esportiva",
+    "imagem": "pesca.webp",
+    "ambiente": "Ao ar livre",
+    "preco": 150,
+    "pessoasMin": 2,
+    "pessoasMax": 6,
+    "duracao": "Dia inteiro",
+    "onde": "Rios do Pantanal, em Barão de Melgaço e Poconé",
+    "descricao": "Passeio de barco com piloteiro no esquema pesque e solte. Confira as regras de pesca de Mato Grosso antes de ir."
+  },
+  {
+    "nome": "Flutuação",
+    "imagem": "flutuacao.webp",
+    "ambiente": "Ao ar livre",
+    "preco": 150,
+    "pessoasMin": 2,
+    "pessoasMax": 10,
+    "duracao": "Meio dia",
+    "onde": "Nobres - MT, a cerca de 150 km de Cuiabá",
+    "descricao": "Nadar com máscara e snorkel em rios de água cristalina, cercado de peixes. Os passeios são feitos com guia."
+  }
+]
+
