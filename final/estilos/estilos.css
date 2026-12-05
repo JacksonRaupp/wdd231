@@ -322,6 +322,17 @@ select {
   font-weight: normal;
 }
 
+#resumo {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 16px;
+}
+
+#resumo dt {
+  color: var(--branco);
+  font-weight: bold;
+}
+
 aside {
   display: grid;
   align-content: start;

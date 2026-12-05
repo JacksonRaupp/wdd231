@@ -10,3 +10,8 @@ export async function buscarAtividades() {
     return [];
   }
 }
+
+export function combinaComODia(atividade, ehDomingo) {
+  if (ehDomingo) return atividade.quando !== "Fora do domingo";
+  return atividade.quando !== "Só domingo";
+}

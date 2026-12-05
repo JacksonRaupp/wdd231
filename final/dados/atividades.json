@@ -8,7 +8,8 @@
     "pessoasMax": 12,
     "duracao": "1 hora",
     "onde": "Kartódromos de Cuiabá e Várzea Grande",
-    "descricao": "Corrida de kart com volta cronometrada. Dá para fazer um campeonato entre os amigos e premiar o mais rápido."
+    "descricao": "Corrida de kart com volta cronometrada. Dá para fazer um campeonato entre os amigos e premiar o mais rápido.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Paintball",
@@ -19,7 +20,8 @@
     "pessoasMax": 20,
     "duracao": "2 horas",
     "onde": "Campos de paintball da Baixada Cuiabana",
-    "descricao": "Dois times, equipamento de proteção e muita estratégia. O pacote básico costuma incluir 100 bolinhas por pessoa."
+    "descricao": "Dois times, equipamento de proteção e muita estratégia. O pacote básico costuma incluir 100 bolinhas por pessoa.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Escape room",
@@ -30,7 +32,8 @@
     "pessoasMax": 6,
     "duracao": "1 hora",
     "onde": "Salas temáticas em Cuiabá",
-    "descricao": "O grupo fica trancado em uma sala temática e precisa resolver enigmas para sair antes de o tempo acabar."
+    "descricao": "O grupo fica trancado em uma sala temática e precisa resolver enigmas para sair antes de o tempo acabar.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Boliche",
@@ -41,7 +44,8 @@
     "pessoasMax": 8,
     "duracao": "1 hora",
     "onde": "Shoppings de Cuiabá",
-    "descricao": "Pista com ar-condicionado e sapatos inclusos. Ótimo para dias de chuva e para grupos com idades diferentes."
+    "descricao": "Pista com ar-condicionado e sapatos inclusos. Ótimo para dias de chuva e para grupos com idades diferentes.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Trilha",
@@ -52,9 +56,10 @@
     "pessoasMax": 15,
     "duracao": "3 horas",
     "onde": "Parque Mãe Bonifácia (Cuiabá) e Chapada dos Guimarães",
-    "descricao": "Caminhada no meio do cerrado, com mirantes e cachoeiras. Leve água, protetor solar e saia cedo para fugir do calor."
+    "descricao": "Caminhada no meio do cerrado, com mirantes e cachoeiras. Leve água, protetor solar e saia cedo para fugir do calor.",
+    "quando": "Fora do domingo"
   },
-   {
+  {
     "nome": "Karaokê",
     "imagem": "karaoke.webp",
     "ambiente": "Local fechado",
@@ -63,7 +68,8 @@
     "pessoasMax": 15,
     "duracao": "3 horas",
     "onde": "Bares com karaokê em Cuiabá",
-    "descricao": "Microfone na mão e repertório que vai do sertanejo ao rock. Quanto maior o grupo, mais divertido."
+    "descricao": "Microfone na mão e repertório que vai do sertanejo ao rock. Quanto maior o grupo, mais divertido.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Tênis de mesa",
@@ -74,7 +80,8 @@
     "pessoasMax": 8,
     "duracao": "2 horas",
     "onde": "Clubes e áreas de lazer de condomínios",
-    "descricao": "Partidas rápidas de simples ou de duplas. Dá para montar um torneio em que quem perde sai e dá a vez."
+    "descricao": "Partidas rápidas de simples ou de duplas. Dá para montar um torneio em que quem perde sai e dá a vez.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Banho de rio",
@@ -85,7 +92,8 @@
     "pessoasMax": 20,
     "duracao": "Dia inteiro",
     "onde": "Balneários da Baixada Cuiabana e da Chapada dos Guimarães",
-    "descricao": "Água fresca, sombra e quiosques para passar o dia. Combine com um churrasco e aproveite até o fim da tarde."
+    "descricao": "Água fresca, sombra e quiosques para passar o dia. Combine com um churrasco e aproveite até o fim da tarde.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Churrasco",
@@ -96,7 +104,8 @@
     "pessoasMax": 30,
     "duracao": "4 horas",
     "onde": "Casa de um amigo, chácara ou área de lazer alugada",
-    "descricao": "O rolê clássico de Mato Grosso: cada um ajuda nas compras e o grupo divide a conta da carne, do carvão e das bebidas."
+    "descricao": "O rolê clássico de Mato Grosso: cada um ajuda nas compras e o grupo divide a conta da carne, do carvão e das bebidas.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Videogame",
@@ -107,7 +116,8 @@
     "pessoasMax": 8,
     "duracao": "3 horas",
     "onde": "Casa de um amigo",
-    "descricao": "Torneio de jogos de futebol, luta ou corrida. Cada um leva um controle e um lanche para dividir."
+    "descricao": "Torneio de jogos de futebol, luta ou corrida. Cada um leva um controle e um lanche para dividir.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Jogos de tabuleiro",
@@ -118,7 +128,8 @@
     "pessoasMax": 8,
     "duracao": "3 horas",
     "onde": "Casa de um amigo ou cafés com jogos",
-    "descricao": "Jogos de estratégia, cartas e dedução. Bom para conversar e dar risada sem gastar quase nada."
+    "descricao": "Jogos de estratégia, cartas e dedução. Bom para conversar e dar risada sem gastar quase nada.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Futebol society",
@@ -129,7 +140,8 @@
     "pessoasMax": 16,
     "duracao": "1 hora",
     "onde": "Quadras de society em Cuiabá e Várzea Grande",
-    "descricao": "O aluguel da quadra é dividido entre todos. Com 16 pessoas dá para montar dois times e ainda ter reservas."
+    "descricao": "O aluguel da quadra é dividido entre todos. Com 16 pessoas dá para montar dois times e ainda ter reservas.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Vôlei de areia",
@@ -140,9 +152,10 @@
     "pessoasMax": 12,
     "duracao": "2 horas",
     "onde": "Quadras de areia em parques e clubes",
-    "descricao": "Jogo em duplas ou em quartetos. Melhor no fim da tarde, quando o sol de Cuiabá dá uma trégua."
+    "descricao": "Jogo em duplas ou em quartetos. Melhor no fim da tarde, quando o sol de Cuiabá dá uma trégua.",
+    "quando": "Fora do domingo"
   },
-   {
+  {
     "nome": "Pesca esportiva",
     "imagem": "pesca.webp",
     "ambiente": "Ao ar livre",
@@ -151,7 +164,8 @@
     "pessoasMax": 6,
     "duracao": "Dia inteiro",
     "onde": "Rios do Pantanal, em Barão de Melgaço e Poconé",
-    "descricao": "Passeio de barco com piloteiro no esquema pesque e solte. Confira as regras de pesca de Mato Grosso antes de ir."
+    "descricao": "Passeio de barco com piloteiro no esquema pesque e solte. Confira as regras de pesca de Mato Grosso antes de ir.",
+    "quando": "Fora do domingo"
   },
   {
     "nome": "Flutuação",
@@ -162,7 +176,55 @@
     "pessoasMax": 10,
     "duracao": "Meio dia",
     "onde": "Nobres - MT, a cerca de 150 km de Cuiabá",
-    "descricao": "Nadar com máscara e snorkel em rios de água cristalina, cercado de peixes. Os passeios são feitos com guia."
+    "descricao": "Nadar com máscara e snorkel em rios de água cristalina, cercado de peixes. Os passeios são feitos com guia.",
+    "quando": "Fora do domingo"
+  },
+  {
+    "nome": "Reunião sacramental e aulas",
+    "imagem": "reuniao-sacramental.webp",
+    "ambiente": "Local fechado",
+    "preco": 0,
+    "pessoasMin": 1,
+    "pessoasMax": 30,
+    "duracao": "2 horas",
+    "onde": "Capelas de A Igreja de Jesus Cristo dos Santos dos Últimos Dias em Cuiabá e Várzea Grande",
+    "descricao": "Tomar o sacramento, cantar os hinos, ouvir os discursos e depois participar das aulas. Convide os amigos para irem juntos.",
+    "quando": "Só domingo"
+  },
+  {
+    "nome": "Refeição na casa dos amigos",
+    "imagem": "refeicao.webp",
+    "ambiente": "Local fechado",
+    "preco": 20,
+    "pessoasMin": 3,
+    "pessoasMax": 15,
+    "duracao": "2 horas",
+    "onde": "Casa de um amigo",
+    "descricao": "Almoço ou jantar em que cada um leva um prato. Uma boa conversa à mesa, sem precisar sair para gastar.",
+    "quando": "Qualquer dia"
+  },
+  {
+    "nome": "Tarde em família",
+    "imagem": "escrituras.webp",
+    "ambiente": "Local fechado",
+    "preco": 0,
+    "pessoasMin": 2,
+    "pessoasMax": 12,
+    "duracao": "2 horas",
+    "onde": "Em casa",
+    "descricao": "Estudar as escrituras juntos, conversar sobre o que cada um aprendeu e terminar com um lanche simples.",
+    "quando": "Qualquer dia"
+  },
+  {
+    "nome": "Noite familiar",
+    "imagem": "noite-familiar.webp",
+    "ambiente": "Local fechado",
+    "preco": 0,
+    "pessoasMin": 2,
+    "pessoasMax": 15,
+    "duracao": "1 hora",
+    "onde": "Em casa",
+    "descricao": "Hino, oração, uma mensagem curta e uma brincadeira. Dá para chamar os amigos e fazer a noite familiar em grupo.",
+    "quando": "Qualquer dia"
   }
 ]
-

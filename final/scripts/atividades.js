@@ -1,11 +1,11 @@
 import { iniciarMenu } from "./menu.mjs";
-import { buscarAtividades } from "./dados.mjs";
+import { buscarAtividades, combinaComODia } from "./dados.mjs";
 import { criarCartao, formatarPreco } from "./cartoes.mjs";
 
 iniciarMenu();
 const atividades = await buscarAtividades();
 
-const filtros = ["Todas", "Ao ar livre", "Local fechado"];
+const filtros = ["Todas", "Ao ar livre", "Local fechado", "Dia do Senhor"];
 const chaveFiltro = "role-filtro";
 
 const areaFiltros = document.querySelector("#filtros");
@@ -28,7 +28,11 @@ function mostrarFiltros() {
 function mostrarAtividades() {
   const filtradas = atividades
     .map((atividade, indice) => ({ atividade, indice }))
-    .filter(({ atividade }) => filtroAtual === "Todas" || atividade.ambiente === filtroAtual);
+    .filter(({ atividade }) => {
+      if (filtroAtual === "Todas") return true;
+      if (filtroAtual === "Dia do Senhor") return combinaComODia(atividade, true);
+      return atividade.ambiente === filtroAtual;
+    });
 
   total.textContent = `${filtradas.length} atividades`;
   lista.innerHTML = filtradas
@@ -46,6 +50,7 @@ function abrirDetalhes(atividade) {
       <li><strong>Preço por pessoa:</strong> ${formatarPreco(atividade.preco)}</li>
       <li><strong>Grupo:</strong> ${atividade.pessoasMin} a ${atividade.pessoasMax} pessoas</li>
       <li><strong>Duração:</strong> ${atividade.duracao}</li>
+      <li><strong>Quando:</strong> ${atividade.quando}</li>
     </ul>
   `;
   modal.showModal();

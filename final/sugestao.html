@@ -5,22 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Rolê em Grupo | Atividades com os amigos em Cuiabá e Várzea Grande</title>
+    <title>Rolê em Grupo | Sua sugestão de rolê</title>
     <meta name="author" content="Jackson Raupp">
     <meta
       name="description"
-      content="Ideias de rolê para fazer com os amigos em Cuiabá e Várzea Grande: kart, paintball, boliche, trilha, banho de rio e mais, com o tempo do dia.">
+      content="Veja os dados que você enviou e as atividades que cabem no tamanho do grupo e no orçamento por pessoa.">
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:site_name" content="Rolê em Grupo">
-    <meta property="og:title" content="Rolê em Grupo | Seu rolê começa aqui">
+    <meta property="og:title" content="Rolê em Grupo | Sua sugestão de rolê">
     <meta
       property="og:description"
-      content="Atividades para fazer com os amigos em Cuiabá e Várzea Grande, com preço, tamanho do grupo e previsão do tempo."
+      content="As atividades que cabem no seu grupo e no seu bolso, em Cuiabá e Várzea Grande."
     >
     <meta property="og:image" content="https://jacksonraupp.github.io/wdd231/final/imagens/og-role.jpg">
-    <meta property="og:url" content="https://jacksonraupp.github.io/wdd231/final/">
+    <meta property="og:url" content="https://jacksonraupp.github.io/wdd231/final/sugestao.html">
 
     <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
 
@@ -33,7 +33,7 @@
 
     <link rel="stylesheet" href="estilos/estilos.css">
 
-    <script type="module" src="scripts/inicio.js"></script>
+    <script type="module" src="scripts/sugestao.js"></script>
   </head>
 
 
@@ -50,46 +50,26 @@
 
       <nav>
         <ul id="menu">
-          <li><a href="index.html" class="ativo" aria-current="page">Início</a></li>
+          <li><a href="index.html">Início</a></li>
           <li><a href="atividades.html">Atividades</a></li>
           <li><a href="monte-seu-role.html">Monte seu rolê</a></li>
         </ul>
       </nav>
     </header>
 
-    <main class="inicio">
-      <section id="hero">
-        <img
-          src="imagens/hero.webp"
-          alt="Cachoeira Véu de Noiva, na Chapada dos Guimarães"
-          width="1200"
-          height="600"
-          fetchpriority="high"
-        >
+    <main>
+      <h1>Sua sugestão de rolê</h1>
 
-        <div id="chamada">
-          <h1>Seu rolê começa aqui</h1>
-          <p>Ideias para curtir com os amigos em Cuiabá e Várzea Grande.</p>
-          <a href="monte-seu-role.html" class="botao">Monte seu rolê</a>
-        </div>
+      <section class="cartao">
+        <h2>Dados enviados</h2>
+        <dl id="resumo"></dl>
       </section>
 
-      <section id="tempo" class="cartao">
-        <h2>Tempo em Cuiabá</h2>
-        <p id="temperatura"></p>
-        <p id="condicao"></p>
-        <ul id="previsao"></ul>
-      </section>
-
-      <section id="destaque" class="cartao">
-        <h2>Atividade em destaque</h2>
-        <div id="atividade-destaque"></div>
-      </section>
-
-      <section id="atividades">
-        <h2>Atividades</h2>
-        <div id="lista-inicio" class="grade"></div>
-        <a href="atividades.html" class="botao">Ver todas as atividades</a>
+      <section>
+        <h2>Atividades que combinam com o grupo</h2>
+        <p id="total"></p>
+        <div id="lista-sugestoes" class="grade"></div>
+        <a href="monte-seu-role.html" class="botao">Montar outro rolê</a>
       </section>
     </main>
 

@@ -5,22 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Rolê em Grupo | Atividades com os amigos em Cuiabá e Várzea Grande</title>
+    <title>Rolê em Grupo | Monte seu rolê</title>
     <meta name="author" content="Jackson Raupp">
     <meta
       name="description"
-      content="Ideias de rolê para fazer com os amigos em Cuiabá e Várzea Grande: kart, paintball, boliche, trilha, banho de rio e mais, com o tempo do dia.">
+      content="Informe quantas pessoas vão, o orçamento por pessoa e o tipo de lugar, e receba sugestões de rolê em Cuiabá e Várzea Grande.">
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:site_name" content="Rolê em Grupo">
-    <meta property="og:title" content="Rolê em Grupo | Seu rolê começa aqui">
+    <meta property="og:title" content="Rolê em Grupo | Monte seu rolê">
     <meta
       property="og:description"
-      content="Atividades para fazer com os amigos em Cuiabá e Várzea Grande, com preço, tamanho do grupo e previsão do tempo."
+      content="Diga o tamanho do grupo e quanto cada um pode gastar: a gente sugere o rolê ideal."
     >
     <meta property="og:image" content="https://jacksonraupp.github.io/wdd231/final/imagens/og-role.jpg">
-    <meta property="og:url" content="https://jacksonraupp.github.io/wdd231/final/">
+    <meta property="og:url" content="https://jacksonraupp.github.io/wdd231/final/monte-seu-role.html">
 
     <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
 
@@ -33,7 +33,7 @@
 
     <link rel="stylesheet" href="estilos/estilos.css">
 
-    <script type="module" src="scripts/inicio.js"></script>
+    <script type="module" src="scripts/monte.js"></script>
   </head>
 
 
@@ -50,47 +50,62 @@
 
       <nav>
         <ul id="menu">
-          <li><a href="index.html" class="ativo" aria-current="page">Início</a></li>
+          <li><a href="index.html">Início</a></li>
           <li><a href="atividades.html">Atividades</a></li>
-          <li><a href="monte-seu-role.html">Monte seu rolê</a></li>
+          <li><a href="monte-seu-role.html" class="ativo" aria-current="page">Monte seu rolê</a></li>
         </ul>
       </nav>
     </header>
 
-    <main class="inicio">
-      <section id="hero">
-        <img
-          src="imagens/hero.webp"
-          alt="Cachoeira Véu de Noiva, na Chapada dos Guimarães"
-          width="1200"
-          height="600"
-          fetchpriority="high"
-        >
+    <main class="monte">
+      <h1>Monte seu rolê</h1>
 
-        <div id="chamada">
-          <h1>Seu rolê começa aqui</h1>
-          <p>Ideias para curtir com os amigos em Cuiabá e Várzea Grande.</p>
-          <a href="monte-seu-role.html" class="botao">Monte seu rolê</a>
-        </div>
-      </section>
+      <form action="sugestao.html" method="get">
+        <label>
+          Seu nome
+          <input type="text" name="nome" id="nome" autocomplete="given-name" required>
+        </label>
 
-      <section id="tempo" class="cartao">
-        <h2>Tempo em Cuiabá</h2>
-        <p id="temperatura"></p>
-        <p id="condicao"></p>
-        <ul id="previsao"></ul>
-      </section>
+        <label>
+          Quantas pessoas vão?
+          <input type="number" name="pessoas" min="1" max="30" value="6" required>
+        </label>
 
-      <section id="destaque" class="cartao">
-        <h2>Atividade em destaque</h2>
-        <div id="atividade-destaque"></div>
-      </section>
+        <label>
+          Orçamento por pessoa (R$)
+          <input type="number" name="orcamento" min="0" max="500" step="5" value="50" required>
+        </label>
 
-      <section id="atividades">
-        <h2>Atividades</h2>
-        <div id="lista-inicio" class="grade"></div>
-        <a href="atividades.html" class="botao">Ver todas as atividades</a>
-      </section>
+        <label>
+          Dia do rolê
+          <select name="dia" required>
+            <option value="">Escolha um dia</option>
+            <option>Sexta-feira</option>
+            <option>Sábado</option>
+            <option>Domingo</option>
+            <option>Feriado</option>
+          </select>
+        </label>
+
+        <label>
+          Onde vocês preferem?
+          <select name="ambiente">
+            <option>Tanto faz</option>
+            <option>Ao ar livre</option>
+            <option>Local fechado</option>
+          </select>
+        </label>
+
+        <button type="submit" class="botao">Ver sugestões</button>
+      </form>
+
+      <aside class="cartao">
+        <h2>Dicas</h2>
+        <p>Em dia de chuva, prefira local fechado: boliche, escape room ou karaokê.</p>
+        <p>Com orçamento curto, trilha, videogame e jogos de tabuleiro são de graça.</p>
+        <p>Grupos grandes combinam com churrasco, futebol society e banho de rio.</p>
+        <p>No domingo, o Dia do Senhor, as sugestões são atividades reverentes: reunião sacramental e aulas, refeição com os amigos, tarde em família e noite familiar.</p>
+      </aside>
     </main>
 
     <footer>
