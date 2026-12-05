@@ -1,0 +1,71 @@
+const chave = "1546c6449c5f50b2ed070a37c466ac66";
+const local = "lat=-15.60&lon=-56.10&units=metric&lang=pt_br";
+const urlAgora = `https://api.openweathermap.org/data/2.5/weather?${local}&appid=${chave}`;
+const urlPrevisao = `https://api.openweathermap.org/data/2.5/forecast?${local}&appid=${chave}`;
+
+const climasDeChuva = ["Rain", "Drizzle", "Thunderstorm"];
+
+function dataLocal(segundos) {
+  return new Date(segundos * 1000).toLocaleDateString("pt-BR", {
+    timeZone: "America/Cuiaba",
+    weekday: "long",
+    day: "numeric",
+  });
+}
+
+function criarDica(agora) {
+  if (climasDeChuva.includes(agora.weather[0].main)) {
+    return "Dia de chuva: melhor um rolê em local fechado, como boliche, escape room ou karaokê.";
+  }
+  if (agora.main.temp >= 35) {
+    return "Calor forte: prefira banho de rio ou atividades com sombra e muita água.";
+  }
+  return "Tempo bom para atividades ao ar livre.";
+}
+
+function resumirDias(lista) {
+  const hoje = dataLocal(Date.now() / 1000);
+  const dias = {};
+
+  lista.forEach((item) => {
+    const dia = dataLocal(item.dt);
+    if (dia === hoje) return;
+
+    dias[dia] ??= { dia, maxima: -Infinity, chuva: 0 };
+    dias[dia].maxima = Math.max(dias[dia].maxima, item.main.temp_max);
+    dias[dia].chuva = Math.max(dias[dia].chuva, item.pop);
+  });
+
+  return Object.values(dias).slice(0, 3);
+}
+
+export async function mostrarTempo() {
+  const temperatura = document.querySelector("#temperatura");
+  const condicao = document.querySelector("#condicao");
+  const dica = document.querySelector("#dica-tempo");
+  const previsao = document.querySelector("#previsao");
+
+  try {
+    const [respostaAgora, respostaPrevisao] = await Promise.all([fetch(urlAgora), fetch(urlPrevisao)]);
+    if (!respostaAgora.ok || !respostaPrevisao.ok) throw new Error("Falha ao buscar o tempo");
+
+    const agora = await respostaAgora.json();
+    const futuro = await respostaPrevisao.json();
+
+    temperatura.textContent = `${Math.round(agora.main.temp)}°C`;
+    condicao.textContent = `Agora: ${agora.weather[0].description}, umidade de ${agora.main.humidity}%`;
+    dica.textContent = criarDica(agora);
+
+    previsao.innerHTML = resumirDias(futuro.list)
+      .map((dia) => `
+        <li>
+          <span>${dia.dia}</span>
+          <span>máx. ${Math.round(dia.maxima)}°C · chuva ${Math.round(dia.chuva * 100)}%</span>
+        </li>`)
+      .join("");
+  } catch (erro) {
+    console.error(erro);
+    temperatura.textContent = "--";
+    condicao.textContent = "Não foi possível carregar o tempo agora.";
+  }
+}

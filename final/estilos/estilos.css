@@ -234,6 +234,20 @@ section {
   list-style: none;
 }
 
+#previsao li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 6px 0;
+  border-top: 1px solid var(--borda);
+}
+
+#dica-tempo {
+  color: var(--branco);
+  font-weight: bold;
+}
+
 #atividade-destaque {
   display: grid;
   gap: 12px;

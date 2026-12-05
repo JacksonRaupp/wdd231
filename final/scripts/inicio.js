@@ -1,8 +1,10 @@
 import { iniciarMenu } from "./menu.mjs";
 import { buscarAtividades } from "./dados.mjs";
 import { criarCartao } from "./cartoes.mjs";
+import { mostrarTempo } from "./tempo.mjs";
 
 iniciarMenu();
+mostrarTempo();
 const atividades = await buscarAtividades();
 
 const lista = document.querySelector("#lista-inicio");
