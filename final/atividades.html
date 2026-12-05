@@ -61,7 +61,12 @@
       <h1>Atividades</h1>
 
       <h2>Escolha o tipo de rolê</h2>
-      <div id="filtros"></div>
+      <div id="filtros">
+        <button type="button" data-filtro="Todas" aria-pressed="true">Todas</button>
+        <button type="button" data-filtro="Ao ar livre" aria-pressed="false">Ao ar livre</button>
+        <button type="button" data-filtro="Local fechado" aria-pressed="false">Local fechado</button>
+        <button type="button" data-filtro="Dia do Senhor" aria-pressed="false">Dia do Senhor</button>
+      </div>
       <p id="total"></p>
 
       <div id="lista-atividades" class="grade"></div>

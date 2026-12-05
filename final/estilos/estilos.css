@@ -313,7 +313,13 @@ section {
 }
 
 #total {
+  min-height: 1.6em;
   color: var(--texto-suave);
+}
+
+#lista-atividades,
+#lista-sugestoes {
+  min-height: 100vh;
 }
 
 dialog {

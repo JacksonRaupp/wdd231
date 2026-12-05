@@ -46,8 +46,10 @@ const total = document.querySelector("#total");
 const lista = document.querySelector("#lista-sugestoes");
 
 if (atividades.length === 0) {
+  lista.remove();
   total.textContent = "Não foi possível carregar as atividades. Tente novamente mais tarde.";
 } else if (combinam.length === 0) {
+  lista.remove();
   total.textContent = "Nenhuma atividade combina com esses dados. Tente aumentar o orçamento ou mudar o tamanho do grupo.";
 } else {
   total.textContent = `${combinam.length} atividades combinam com o grupo, da mais barata para a mais cara.`;

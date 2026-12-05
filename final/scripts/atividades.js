@@ -5,7 +5,6 @@ import { criarCartao, formatarPreco } from "./cartoes.mjs";
 iniciarMenu();
 const atividades = await buscarAtividades();
 
-const filtros = ["Todas", "Ao ar livre", "Local fechado", "Dia do Senhor"];
 const chaveFiltro = "role-filtro";
 
 const areaFiltros = document.querySelector("#filtros");
@@ -17,12 +16,9 @@ const conteudoModal = document.querySelector("#detalhes-conteudo");
 let filtroAtual = localStorage.getItem(chaveFiltro) || "Todas";
 
 function mostrarFiltros() {
-  areaFiltros.innerHTML = filtros
-    .map((filtro) => `
-      <button type="button" data-filtro="${filtro}" aria-pressed="${filtro === filtroAtual}">
-        ${filtro}
-      </button>`)
-    .join("");
+  areaFiltros.querySelectorAll("button").forEach((botao) => {
+    botao.setAttribute("aria-pressed", botao.dataset.filtro === filtroAtual);
+  });
 }
 
 function mostrarAtividades() {
