@@ -5,6 +5,10 @@ const urlPrevisao = `https://api.openweathermap.org/data/2.5/forecast?${local}&a
 
 const climasDeChuva = ["Rain", "Drizzle", "Thunderstorm"];
 
+function criarIcone(clima, tamanho) {
+  return `<img src="https://openweathermap.org/img/wn/${clima.icon}@2x.png" alt="${clima.description}" width="${tamanho}" height="${tamanho}">`;
+}
+
 function dataLocal(segundos) {
   return new Date(segundos * 1000).toLocaleDateString("pt-BR", {
     timeZone: "America/Cuiaba",
@@ -31,7 +35,9 @@ function resumirDias(lista) {
     const dia = dataLocal(item.dt);
     if (dia === hoje) return;
 
-    dias[dia] ??= { dia, maxima: -Infinity, chuva: 0 };
+    const clima = { ...item.weather[0], icon: item.weather[0].icon.replace("n", "d") };
+    dias[dia] ??= { dia, maxima: -Infinity, chuva: 0, clima };
+    if (item.dt_txt.includes("15:00:00")) dias[dia].clima = clima;
     dias[dia].maxima = Math.max(dias[dia].maxima, item.main.temp_max);
     dias[dia].chuva = Math.max(dias[dia].chuva, item.pop);
   });
@@ -52,14 +58,14 @@ export async function mostrarTempo() {
     const agora = await respostaAgora.json();
     const futuro = await respostaPrevisao.json();
 
-    temperatura.textContent = `${Math.round(agora.main.temp)}°C`;
+    temperatura.innerHTML = `${criarIcone(agora.weather[0], 80)} ${Math.round(agora.main.temp)}°C`;
     condicao.textContent = `Agora: ${agora.weather[0].description}, umidade de ${agora.main.humidity}%`;
     dica.textContent = criarDica(agora);
 
     previsao.innerHTML = resumirDias(futuro.list)
       .map((dia) => `
         <li>
-          <span>${dia.dia}</span>
+          <span class="dia">${criarIcone(dia.clima, 40)} ${dia.dia}</span>
           <span>máx. ${Math.round(dia.maxima)}°C · chuva ${Math.round(dia.chuva * 100)}%</span>
         </li>`)
       .join("");
