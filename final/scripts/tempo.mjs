@@ -4,6 +4,11 @@ const urlAgora = `https://api.openweathermap.org/data/2.5/weather?${local}&appid
 const urlPrevisao = `https://api.openweathermap.org/data/2.5/forecast?${local}&appid=${chave}`;
 
 const climasDeChuva = ["Rain", "Drizzle", "Thunderstorm"];
+const ordemDeGravidade = ["01", "02", "03", "04", "50", "13", "10", "09", "11"];
+
+function gravidade(clima) {
+  return ordemDeGravidade.indexOf(clima.icon.slice(0, 2));
+}
 
 function criarIcone(clima, tamanho) {
   return `<img src="https://openweathermap.org/img/wn/${clima.icon}@2x.png" alt="${clima.description}" width="${tamanho}" height="${tamanho}">`;
@@ -37,7 +42,7 @@ function resumirDias(lista) {
 
     const clima = { ...item.weather[0], icon: item.weather[0].icon.replace("n", "d") };
     dias[dia] ??= { dia, maxima: -Infinity, chuva: 0, clima };
-    if (item.dt_txt.includes("15:00:00")) dias[dia].clima = clima;
+    if (gravidade(clima) > gravidade(dias[dia].clima)) dias[dia].clima = clima;
     dias[dia].maxima = Math.max(dias[dia].maxima, item.main.temp_max);
     dias[dia].chuva = Math.max(dias[dia].chuva, item.pop);
   });
